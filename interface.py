@@ -12,7 +12,12 @@ def leiaint (msg):
             return n
 
 def linha():
-    print('='*35)
+    print('='*40)
+
+def cabecalho(txt):
+    linha()
+    print(txt.center(40))
+    linha()
 
 def interface():
     loop = False
