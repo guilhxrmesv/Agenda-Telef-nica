@@ -5,7 +5,7 @@ loop = False
 while not loop:
     resposta = interface()
     if resposta == 1: 
-        cabecalho('MOSTRAR LISTA')
+        cabecalho('LISTA COMPLETA')
     else:
         if resposta == 2:
             cabecalho ('ADICIONAR CONTATO')
